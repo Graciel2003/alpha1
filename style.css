@@ -1,0 +1,154 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+    font-family: "candara", sans-serif;
+    line-height: 1.5;
+}
+.topbar{
+    background-color: white;
+    /*background-color: rgb(255, 60, 0);*/
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    height: auto;
+    position: fixed;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+.topbarNav{
+    /*background-color: yellow;*/
+    padding: 5px;
+}
+.topbarNav a{
+    padding-left:  45px;
+    text-decoration: none;
+    color: rgba(110, 109, 109, 0.76);
+    transition: .3s;
+    line-height: 1.7;
+}
+.topbarNav a:hover{
+    text-decoration: underline;
+    color: black;
+}
+.social{
+    /*background-color: blue;*/
+    padding: 5px;
+    margin-top:10px;
+}
+.social a{
+    padding-left: 20px;
+    opacity: 0.5;
+    transition: .3s;
+    
+}
+.social a:hover{
+    opacity: 1;
+}
+.social a img{
+    width: 30px;
+}
+.banniere{
+    background-image: url('image/monImage.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height:300px;
+    width: 100%;
+}
+.contenair{
+    padding: 20px;
+}
+.articleImage img{
+    width: 100%
+    
+}
+.article-date{
+    font-size: 25px;
+    color: rgb(155, 151, 151);
+}
+.article-titre a{
+    font-size: 37px;
+    color: rgb(155, 151, 151);
+    text-decoration: none;
+    transition: .3s;
+}
+.article-titre a:hover{
+    text-decoration: underline;
+    color: black;
+}
+.seconadaire{
+    background-color: rgb(228, 219, 219);
+    padding: 20px;
+}
+.seconadaire h2{
+    /*background-color: antiquewhite;*/
+    font-size: 25px;
+}
+.seconadaire ul,li{
+    /*background-color: blue;*/
+    margin: 0;
+    padding-left: 0;
+}
+.seconadaire ul li{
+    list-style: none;
+    line-height: 1.9;
+}
+.seconadaire ul li a{
+    text-decoration: none;
+    color:rgba(110, 109, 109, 0.76) ;
+    transition: .3s;
+}
+.seconadaire ul li a:hover{
+    text-decoration: underline;
+    color: black;
+}
+.seconadaire hr{
+    border: 1px solid rgb(199, 197, 197);
+}
+.pied{
+    position: absolute;
+    width: 100%;
+    background-color: rgb(211, 206, 216);
+    margin-bottom: 0;
+}
+.pied p{
+    text-align: center;
+}
+@media only screen and (min-width:1000px){
+    .topbar{
+        /*background-color: red;*/
+        display: flex;
+        justify-content:space-between;
+    }
+}
+@media only screen and (min-width:900px){
+    .article{
+        /*background-color: red;*/
+        display: flex;
+        
+    }
+    .contenue{
+        /*background-color: blue;*/
+        padding: 20px;
+        margin: 20px;
+    }
+    .articleImage{
+        margin-top: 100px;
+    }
+}
+@media only screen and (min-width:1200px){
+    .contenair{
+        display: flex;
+    }
+    .articleImage img{
+        width: 300px;
+    }
+    .principal{
+        width: calc(100% - 300px);
+    }
+    .seconadaire{
+        width:300px;
+    }
+}
